@@ -1,0 +1,12 @@
+node_modules/
+dist/
+uploads/
+.venv-whisper/
+.cache/
+models/
+bin/
+.env
+.mcp-token
+.cursor/mcp.json
+*.log
+.DS_Store
